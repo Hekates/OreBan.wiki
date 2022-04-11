@@ -5,6 +5,6 @@
 
 ### **Setup**
 * [[Installation]]
-* [[config.yml]]
+* [[Config Files]]
 * [[Permissions]]
 * [[Commands]]
