@@ -92,4 +92,5 @@ additional-blocks:
 additional-items:
   - "CHARCOAL"
 
-#For a more detailed explenation and an unedited version of the config.yml file check out the wiki page (https://github.com/Hekates/OreBan/wiki/Config-Files#configyml)```
+#For a more detailed explenation and an unedited version of the config.yml file check out the wiki page (https://github.com/Hekates/OreBan/wiki/Config-Files#configyml)
+```
