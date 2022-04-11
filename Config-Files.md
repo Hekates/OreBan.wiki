@@ -1,6 +1,7 @@
 # Config Files
 ## config.yml
 ### In-depth Explenation
+This may be added in the future but 'till then follow the comments in the config.yml or ask your question [here](https://github.com/Hekates/OreBan/discussions/2#discussion-3941893).
 ### Unedited Version
 If you want to reset your config/ see what you have changed or for any other reason, here's the unedited config.yml
 ```yaml
