@@ -108,7 +108,7 @@ To add a custom language to the plugin, simply duplicate an existing language fi
 
 ## en.json
 This is the English language file. It gets loaded by default.
-
+### Unedited version
 ```json
 {
   "console.ore.confirm" : "Set banned ores!"
@@ -117,7 +117,7 @@ This is the English language file. It gets loaded by default.
 
 ## de.json
 This is the German language file. To use it, simply change the language in the config to `"de"`.
-
+### Unedited version
 ```json
 {
   "console.ore.confirm" : "Die gebannten Ertze wurden festgelegt!"
