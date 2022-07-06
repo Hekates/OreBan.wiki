@@ -1,4 +1,4 @@
-# Config Files
+# Main Config
 ## config.yml
 ### In-depth Explenation
 This may be added in the future but 'till then follow the comments in the config.yml or ask your question [here](https://github.com/Hekates/OreBan/discussions/2#discussion-3941893).
@@ -98,5 +98,28 @@ additional-blocks:
 additional-items:
   - "CHARCOAL"
 
-#For a more detailed explenation and an unedited version of the config.yml file check out the wiki page (https://github.com/Hekates/OreBan/wiki/Config-Files#configyml)
+#For a more detailed explanation and an unedited version of the config.yml file check out the wiki page (https://github.com/Hekates/OreBan/wiki/Config-Files#configyml)
+```
+# Language Folder
+The language folder (`\plugins\OreBan\lang`) contains the language-file(s). The language-file which is specified in the config gets loaded in, whenever the plugin gets (re-)loaded and there isn't a file loaded corresponding to the specified language. Without changing the language, the file `en.json` should be located in the mentioned directory. If the language is set to German in the `config.yml` after loading the plugin for the first time, there should be an `en.json` and a `de.json` located in the `\lang` directory.
+
+## Custom Languages
+To add a custom language to the plugin, simply duplicate an existing language file and rename it. Next, you can open the new language file in a text editor like notepad++ or the built-in and change the texts to your liking. Don't forget to save the file! Next, you need to change the language in the `config.yml` to the new filename without the ending. Finally, reload the plugin and all the messages should be replaced.
+
+## en.json
+This is the English language file. It gets loaded by default.
+
+```json
+{
+  "console.ore.confirm" : "Set banned ores!"
+}
+```
+
+## de.json
+This is the German language file. To use it, simply change the language in the config to `"de"`.
+
+```json
+{
+  "console.ore.confirm" : "Die gebannten Ertze wurden festgelegt!"
+}
 ```
