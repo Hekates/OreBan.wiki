@@ -100,6 +100,8 @@ additional-items:
 
 #For a more detailed explanation and an unedited version of the config.yml file check out the wiki page (https://github.com/Hekates/OreBan/wiki/Config-Files#configyml)
 ```
+
+
 # Language Folder
 The language folder (`\plugins\OreBan\lang`) contains the language-file(s). The language-file which is specified in the config gets loaded in, whenever the plugin gets (re-)loaded and there isn't a file loaded corresponding to the specified language. Without changing the language, the file `en.json` should be located in the mentioned directory. If the language is set to German in the `config.yml` after loading the plugin for the first time, there should be an `en.json` and a `de.json` located in the `\lang` directory.
 
